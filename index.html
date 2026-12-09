@@ -117,40 +117,31 @@
             <div class="card h-100 shadow-sm border-0 bg-body-tertiary">
                 <div class="card-body justify-content-center p-4">
                 
-                  <h2 class="talk-title fs-4 fw-bold">
-		    Runtime Analysis of Cartesian Genetic Programming on MAX: A Proven Exponential Speedup
+                 <h2 class="talk-title fs-4 fw-bold">
+		    When Is Local Search Both Effective and Efficient?
                 </h2>    
-                <div class="speaker my-2"><i class="bi bi-mic-fill me-1"></i>
-		  Roman Kalkreuth
-                  <span class="text-body-tertiary"> &nbsp;·&nbsp; RWTH Aachen University, Germany </span>
-                </div>                    
-                <!--<p> Abstract (TBA).</p>-->                
-		  <p>
-Genetic Programming (GP) is a search paradigm inspired from natural evolution 
-for the automated discovery of expressions, functions, and computer
-programs. Cartesian GP (CGP) is a flavor of GP that uses a graph-based model to
-encode candidate programs, as contrasted to the conventional Tree-based GP
-(TGP). Since its inception two decades ago, CGP has predominantly been analyzed
-empirically, thus little is known regarding its theoretical performance guarantees.            
-            </p>
-            <p>
-This work analyzes CGP for the <code>MAX</code> problem, which has been only 
-rigorously studied for TGP with a proven expected runtime superlinear in the 
-optimal program length \(n\). We prove that the expected time for 
-the (\(1\)+\(1\)) CGP employing common mutation operators to evolve an equivalent 
-optimal of the same output is polylogarithmic in \(n\), specifically 
-at most \(O(\log^9{n})\). This is remarkable, as it shows an
-exponential speedup by switching to CGP. 
 
-Our results shed light on the benefit and the compactness of the graph-based
-representation for programs, and on how CGP can navigate its 
-search and fitness spaces efficiently. This is a first proven performance 
-guarantee for CGP on an established benchmark problem. Experiments
-complement our theoretical findings.
-            </p>                
+                <div class="speaker my-2">
+                <!--<i class="bi bi-mic-fill me-1"></i>
+                TBA
+                <span class="text-body-tertiary"> 
+                  &nbsp;·&nbsp; Speaker Affiliation
+                </span>-->
+                <i class="bi bi-mic-fill me-1"></i>
+                    Sofia Vasquez Alferez
+                <span class="text-body-tertiary">
+                    &nbsp;·&nbsp; Utrecht University, Netherlands
+                </span>
+                </div>
+
+                <!--<p> Abstract (TBA).</p>-->                
+                <p>
+                Local search is often used for combinatorial optimization problems. Sometimes it works well, and sometimes it does not. Why? In this talk I consider combinatorial optimisation problems represented as Valued Constraint Satisfaction Problems (VCSPs). I then analyze explicit structural properties of the VCSPs and show that these structural properties can be sufficient to bound the behaviour of different local search algorithms. Indeed, they can sometimes be used to show exponential separation in the running time of different local search, such as greedy and random. One advantage of this analytic approach over analyses that purely focus on the topological characteristics of fitness landscapes is the following: It is, in principle, possible to check whether a VCSP instance has the structural property that makes it easy or hard for specific local searches.
+                </p>            
+
                 <div class="speaker my-2">
                 <i class="bi bi-clock me-1"></i>
-                    Tuesday, Dec 1 at 16:00 CET
+                    Tuesday, Dec 8 at 16:00 CET <!-- Update the timing here -->
                 <a href="https://uni-passau.zoom-x.de/j/64779445248?pwd=ffFmeSI6Mb0YbSjbpxTam3N6Q5hIwK.1" class="btn btn-season mx-3" target="_blank" rel="noopener">
                     <i class="bi bi-camera-video-fill me-2"></i>
                     Join the seminar
@@ -629,7 +620,7 @@ complement our theoretical findings.
 
       <div class="talk-content flex-grow-1">
         <div class="talk-title">
-          Title (TBA)
+          When Is Local Search Both Effective and Efficient?
         </div>
 
         <div class="speaker mt-2">
@@ -652,7 +643,7 @@ complement our theoretical findings.
         <div class="collapse" id="abstract8">
           <div class="abstract border-top pt-3 mt-2">
             <p>
-              Abstract (TBA)
+            Local search is often used for combinatorial optimization problems. Sometimes it works well, and sometimes it does not. Why? In this talk I consider combinatorial optimisation problems represented as Valued Constraint Satisfaction Problems (VCSPs). I then analyze explicit structural properties of the VCSPs and show that these structural properties can be sufficient to bound the behaviour of different local search algorithms. Indeed, they can sometimes be used to show exponential separation in the running time of different local search, such as greedy and random. One advantage of this analytic approach over analyses that purely focus on the topological characteristics of fitness landscapes is the following: It is, in principle, possible to check whether a VCSP instance has the structural property that makes it easy or hard for specific local searches.
             </p>
           </div>
         </div>
