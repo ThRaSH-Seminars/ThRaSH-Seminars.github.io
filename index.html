@@ -134,7 +134,27 @@
                 </span>
                 </div>
 
-                <p> Abstract (TBA).</p>
+                <p> The Metropolis algorithm is a Markov chain Monte Carlo (MCMC)
+		  technique originally developed for sampling. By choosing an
+		  appropriate target distribution along with a temperature, it can be
+		  used as a randomized optimization algorithm. A recent work presented
+		  at IJCAI 2026 investigated the performance of the Metropolis algorithm
+		  in quadratic optimization and compared it with parallel tempering,
+		  another MCMC variant. The authors showed that a simple quadratic
+		  landscape can be parameterized such that, for any fixed temperature,
+		  the Metropolis algorithm requires \(\Omega(n^{\delta_L+1})\) iterations
+		  with high probability, where \(\delta_L\) is a tunable energy barrier
+		  parameter. In contrast, parallel tempering with asymmetric migrations
+		  and suitable temperature settings independent of the landscape
+		  parameters optimizes the same landscape in \(O(n^2\log n)\) iterations
+		  with high probability. These results raise questions about the
+		  effectiveness of other Metropolis-based algorithms. As a preliminary
+		  investigation, we consider simulated annealing, which allows the
+		  temperature of a single Metropolis process to decrease over time. We
+		  prove that, on the same parameterized landscape, simulated annealing
+		  suffers the same runtime lower bound as the fixed-temperature
+		  Metropolis algorithm for any monotone cooling schedule.
+		</p>
 
                 <div class="speaker my-2">
                 <i class="bi bi-clock me-1"></i>
@@ -685,7 +705,26 @@ complement our theoretical findings.
         <div class="collapse" id="abstract9">
           <div class="abstract border-top pt-3 mt-2">
             <p>
-              Abstract (TBA)
+	      The Metropolis algorithm is a Markov chain Monte Carlo (MCMC)
+		  technique originally developed for sampling. By choosing an
+		  appropriate target distribution along with a temperature, it can be
+		  used as a randomized optimization algorithm. A recent work presented
+		  at IJCAI 2026 investigated the performance of the Metropolis algorithm
+		  in quadratic optimization and compared it with parallel tempering,
+		  another MCMC variant. The authors showed that a simple quadratic
+		  landscape can be parameterized such that, for any fixed temperature,
+		  the Metropolis algorithm requires \(\Omega(n^{\delta_L+1})\) iterations
+		  with high probability, where \(\delta_L\) is a tunable energy barrier
+		  parameter. In contrast, parallel tempering with asymmetric migrations
+		  and suitable temperature settings independent of the landscape
+		  parameters optimizes the same landscape in \(O(n^2\log n)\) iterations
+		  with high probability. These results raise questions about the
+		  effectiveness of other Metropolis-based algorithms. As a preliminary
+		  investigation, we consider simulated annealing, which allows the
+		  temperature of a single Metropolis process to decrease over time. We
+		  prove that, on the same parameterized landscape, simulated annealing
+		  suffers the same runtime lower bound as the fixed-temperature
+		  Metropolis algorithm for any monotone cooling schedule.
             </p>
           </div>
         </div>
